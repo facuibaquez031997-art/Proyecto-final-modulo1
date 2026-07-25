@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🗂️Admin Panel - Appwise</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src = "JS/juegos/main.js" defer></script>
+    <script type="module" src="JS/repositorios/main.js" defer></script>
+    <script type="module" src="JS/input/main.js" defer></script>
+    <script type="module" src="JS/dashboard/main.js"></script>
+</head>
+<body>
+    <aside>
+        <img class="Logo" src="img/Copilot_20260705_210134.png" alt="Logo FeiCode">
+        <nav>
+            <!-- <details >
+               <summary>
+                    📊Dashoard 
+                </summary>
+                <button class="btn-dash">¿Quien soy?</button>
+            </details> -->
+
+            <details>
+                <summary>
+                    🗂️Proyectos
+                </summary>
+                <button class="btn-rep">Receta de la Abuela</button>
+                <button class="btn-rep">Blog del Hacker</button>
+                <button class="btn-rep">Registro de Usuario</button>
+                <button class="btn-rep">Landing Page</button>
+                <button class="btn-rep">Gestor de tareas</button>
+                <button class="btn-rep">Acordeon</button>
+                <button class="btn-rep">Directorio de empleados</button>
+                <button class="btn-rep">Carrito de compras</button>
+                <button class="btn-rep">Buscador de sucursales</button>
+                <button class="btn-rep">Dashboard</button>
+            </details>
+
+            <details>
+                <summary>
+                    🎮Juegos
+                </summary>
+                <button class="btn">Piedra, Papel o Tijera</button>
+                <button class="btn">Ping-Pong</button>
+                <button class="btn">Contador de Monedas</button>
+                <button class="btn">Golpea al Topo</button>
+                <button class="btn">Cronometro</button>
+                <button class="btn">Buscador de Peliculas</button>
+                <button class="btn">Memory Game</button>
+                <button class="btn">El Oraculo</button>
+            </details>
+        </nav>
+    </aside>
+    <main>
+        <header>
+            <input id="input" class="buscador" type="text" placeholder="Buscar en el panel...">
+            <ul id="sugerencias"></ul>
+            <button id="btnBuscador" class="nuevo-usuario" type="submit">🔎Buscar</button>
+        </header>
+        <div class="presentacion">
+            <img class="Logo-oficial" src="img/logo full-stack.png" alt="logo-oficial">
+            <p>Hola, soy Facundo Emanuel Ibaquez, Técnico Superior en Programación y estudiante de la diplomatura en AppWise Academy. <br>
+                 Me apasiona el desarrollo Full‑Stack y disfruto crear aplicaciones completas, desde el frontend con React, TypeScript, HTML y CSS, hasta el backend con Node.js, Bases de Datos y JavaScript. <br>
+                 Me gusta aprender constantemente y buscar soluciones prácticas que hagan que cada proyecto sea útil, dinámico y con un toque personal.
+            </p>
+        </div>
+        <section id="contenedor-repo">
+            <div>
+                <button id="btn-regresar" type="button">Regresar</button>
+            </div>
+        </section>
+        <section>
+            <div id="contenedor-juegos">
+                <button id="btn-atras" type="button">Regresar</button>
+            </div>
+        </section>
+    </main>
+    </body>
+</html>
+ 
+            
